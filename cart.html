@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <title>Document</title>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg bg-white shadow-sm py-3">
+    <div class="container">
+
+        <!-- Logo -->
+        <a class="navbar-brand fw-bold fs-3" href="#">
+            NordicNest
+        </a>
+
+        <!-- Mobile Toggle -->
+        <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbar">
+
+            <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <!-- Navigation -->
+        <div class="collapse navbar-collapse" id="navbar">
+
+            <ul class="navbar-nav mx-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="shop.html">Shop</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="orders.html">My Orders</a>
+                </li>
+
+            </ul>
+
+            <!-- Right Side -->
+            <div class="d-flex align-items-center gap-3">
+
+                <a href="wishlist.html" class="text-dark fs-5 text-decoration-none">
+                    ❤️
+                </a>
+
+                <a href="cart.html" class="text-dark text-decoration-none position-relative">
+
+    🛒
+
+    <span
+        id="cart-count"
+        class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">
+
+        0
+
+    </span>
+
+</a>
+
+                <a href="login.html"
+                id="profile-link"
+                class="text-dark fs-5 text-decoration-none">
+                    👤
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+</nav>
+    <section class="cart-section py-5">
+
+    <div class="container">
+
+        <h2 class="fw-bold mb-5 text-center">
+            Shopping Cart
+        </h2>
+
+        <div class="row g-4">
+
+            <!-- Cart Items -->
+            <div class="col-lg-8">
+                <div id="cart-items"></div>
+            </div>
+
+            <!-- Summary -->
+            <div class="col-lg-4">
+
+                <div class="cart-summary">
+
+                    <h4 class="mb-4">Order Summary</h4>
+
+                    <div class="d-flex justify-content-between mb-3">
+                        <span>Subtotal</span>
+                        <strong id="subtotal">₹0</strong>
+                    </div>
+
+                    <div class="d-flex justify-content-between mb-3">
+                        <span>Shipping</span>
+                        <strong>Free</strong>
+                    </div>
+
+                    <hr>
+
+                    <div class="d-flex justify-content-between mb-4">
+                        <h5>Total</h5>
+                        <h5 id="total">₹0</h5>
+                    </div>
+
+                <button
+                    id="checkout-btn"
+                    class="btn btn-brand w-100 py-3">
+                    Proceed to Checkout
+                </button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+
+    <div
+        id="liveToast"
+        class="toast align-items-center text-bg-success border-0"
+        role="alert">
+
+        <div class="d-flex">
+
+            <div class="toast-body" id="toast-message">
+                Success
+            </div>
+
+            <button
+                type="button"
+                class="btn-close btn-close-white me-2 m-auto"
+                data-bs-dismiss="toast">
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"></script>
+
+<script src="js/products.js"></script>
+<script src="js/ui.js"></script>
+<script src="js/main.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>
